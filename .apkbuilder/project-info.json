@@ -1,0 +1,15 @@
+{
+  "name": "raqsh_project",
+  "type": "android",
+  "sizeBytes": 24793,
+  "fileCount": 20,
+  "languages": ["Kotlin"],
+  "buildFiles": ["app/build.gradle", "build.gradle", "settings.gradle"],
+  "buildSystem": "Gradle",
+  "buildReason": "تم العثور على ملفات Gradle وإضافة Android",
+  "preflightChecks": ["التحقق من نوع المشروع وملفات التعريف", "التحقق من AndroidManifest.xml وإعدادات Gradle", "تحديد نسخة Java وGradle وAndroid SDK المناسبة", "البناء ثم التحقق من سلامة APK", "استبعاد أسماء ملفات الاعتماد المعروفة قبل الرفع"],
+  "sourceFiles": 15,
+  "testFiles": 0,
+  "intelligenceScore": 65,
+  "buildCommand": "gradle assembleDebug"
+}
